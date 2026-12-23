@@ -4,6 +4,7 @@
 
 <br/>
 
+[![CI](https://github.com/s-markakis/sentrynotch/actions/workflows/ci.yml/badge.svg)](https://github.com/s-markakis/sentrynotch/actions/workflows/ci.yml)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111111?logo=apple&logoColor=white)
 ![Swift 5.9](https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-3da35d)
@@ -118,7 +119,7 @@ The agent's name shows as a tag on the permission card. See
 **Homebrew** (once a signed release is published to the tap):
 
 ```bash
-brew install --cask SP1R4/tap/sentry-notch
+brew install --cask s-markakis/tap/sentry-notch
 ```
 
 Or **download** the latest `.dmg` from the [Releases page](../../releases/latest) and drag
@@ -140,7 +141,7 @@ Rather not trust an unsigned binary? [Build from source](#build-from-source) —
 Requires macOS 14+ and a Swift 5.9 toolchain (Xcode or Command Line Tools).
 
 ```bash
-git clone https://github.com/SP1R4/sentrynotch.git
+git clone https://github.com/s-markakis/sentrynotch.git
 cd sentrynotch
 swift build                 # compile
 swift run SentryNotchTests  # run the test suite (no XCTest needed)
